@@ -1,0 +1,31 @@
+h1{
+    text-align: center;
+color: blue;
+
+}
+#hd1{
+    text-decoration: underline;
+    color: aqua;
+}
+.paragraph{
+font-weight: bold;
+font-style: italic;
+}
+#membership{
+background-color: rgb(59, 230, 8);
+margin: 40px;
+padding: 30px;
+border-radius: 40px;
+color: aliceblue;
+
+
+}
+
+#membership h3{
+text-align: center;
+font-family: fantasy;
+}
+#membership:hover{
+color: coral;
+background-color: rebeccapurple;
+}
